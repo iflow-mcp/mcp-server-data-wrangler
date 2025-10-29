@@ -1,5 +1,5 @@
 [project]
-name = "mcp-data-wrangler"
+name = "iflow-mcp_mcp-server-data-wrangler"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
